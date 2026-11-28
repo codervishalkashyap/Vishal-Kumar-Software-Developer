@@ -80,20 +80,7 @@ export default function Hero() {
                 fetchpriority="high"
               />
             </div>
-            <motion.div
-              className="float-chip float-chip--a"
-              animate={{ y: [0, -8, 0] }}
-              transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-            >
-              React · Node · MongoDB
-            </motion.div>
-            <motion.div
-              className="float-chip float-chip--b"
-              animate={{ y: [0, 8, 0] }}
-              transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
-            >
-              Python · NLP · LLMs
-            </motion.div>
+
           </div>
         </motion.div>
       </div>
